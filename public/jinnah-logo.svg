@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <!-- Gold Gradient for Outer Ring -->
+    <linearGradient id="goldRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C59B48" />
+      <stop offset="25%" stop-color="#DEB868" />
+      <stop offset="50%" stop-color="#C59B48" />
+      <stop offset="75%" stop-color="#E5C578" />
+      <stop offset="100%" stop-color="#B88A36" />
+    </linearGradient>
+
+    <!-- Sun Gradient -->
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD54F" />
+      <stop offset="60%" stop-color="#FFA726" />
+      <stop offset="100%" stop-color="#FB8C00" />
+    </linearGradient>
+
+    <!-- Ribbon Gradient -->
+    <linearGradient id="ribbonGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E53935" />
+      <stop offset="45%" stop-color="#C62828" />
+      <stop offset="100%" stop-color="#8E0000" />
+    </linearGradient>
+
+    <linearGradient id="ribbonDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8E0000" />
+      <stop offset="100%" stop-color="#550000" />
+    </linearGradient>
+
+    <!-- Text Path for Circular Institute Name -->
+    <!-- Center (250, 250), radius 220 -->
+    <path id="textArcPath" d="M 60,250 A 215,215 0 1,1 440,250" fill="none" />
+    
+    <!-- Filter for subtle 3D shadow on ribbon -->
+    <filter id="ribbonShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <!-- Outer Gold Ring -->
+  <circle cx="250" cy="250" r="242" fill="none" stroke="url(#goldRing)" stroke-width="32" />
+  <circle cx="250" cy="250" r="226" fill="#FFFFFF" stroke="#B88A36" stroke-width="2" />
+
+  <!-- Circular Text along the top arc -->
+  <text fill="#212121" font-family="'Arial Black', 'Impact', sans-serif" font-weight="900" font-size="24.5" letter-spacing="2.8">
+    <textPath href="#textArcPath" startOffset="50%" text-anchor="middle">
+      JINNAH INSTITUTE OF NURSING &amp; ALLIED HEALTH SCIENCES
+    </textPath>
+  </text>
+
+  <!-- ================= CENTER GRAPHICS ================= -->
+  
+  <!-- Golden Sun -->
+  <circle cx="205" cy="295" r="52" fill="url(#sunGrad)" />
+
+  <!-- Green Wheat / Plant Shoots rising from bottom-left through sun -->
+  <g>
+    <!-- Left Leaf 1 -->
+    <path d="M 140,335 C 145,310 160,285 175,265 C 168,280 162,310 168,335 Z" fill="#2E7D32" />
+    <!-- Left Leaf 2 (Curved outwards) -->
+    <path d="M 170,335 C 160,315 140,305 125,305 C 140,315 155,325 170,335 Z" fill="#43A047" />
+    <!-- Center Stalk -->
+    <path d="M 172,340 C 180,300 195,260 215,220 C 205,250 195,295 188,340 Z" fill="#1B5E20" />
+    <!-- Secondary Leaf -->
+    <path d="M 188,310 C 195,280 205,255 215,240 C 208,265 200,290 192,315 Z" fill="#66BB6A" />
+  </g>
+
+  <!-- Center Stylized Text "JiNAh" in Dark Brown Geometric Letters -->
+  <g fill="#3E2723">
+    <!-- Green Dot for 'i' -->
+    <circle cx="166" cy="153" r="10.5" fill="#00897B" />
+
+    <!-- 'J' Letter -->
+    <path d="M 134,170 L 160,170 L 160,235 C 160,248 152,256 138,256 L 95,256 L 95,242 L 132,242 C 140,242 144,238 144,232 L 144,170 Z" />
+
+    <!-- 'i' Letter stem -->
+    <path d="M 158,170 L 174,170 L 174,250 L 158,250 Z" />
+
+    <!-- 'N' Letter (Stylized geometric) -->
+    <path d="M 180,170 L 198,170 L 235,238 L 235,170 L 253,170 L 253,250 L 234,250 L 198,185 L 198,250 L 180,250 Z" />
+
+    <!-- 'A' Letter (Stylized geometric with angular cut) -->
+    <path d="M 261,170 L 285,170 L 334,250 L 314,250 L 302,230 L 276,230 L 276,215 L 293,215 L 278,190 L 261,250 L 244,250 Z" />
+
+    <!-- 'h' Letter (Stylized geometric) -->
+    <path d="M 336,168 L 354,168 L 354,200 C 362,198 375,198 388,206 L 388,248 L 368,248 L 368,214 C 362,211 356,212 354,215 L 354,250 L 336,250 Z" />
+  </g>
+
+  <!-- Open Book Emblem (Below letters, cx=250, cy=355) -->
+  <g>
+    <!-- Left Book Cover / Outer Page -->
+    <polygon points="244,350 180,298 156,360 238,400" fill="#4E342E" />
+    <!-- Left Inner Pages (Gold/Tan) -->
+    <polygon points="242,354 186,306 170,358 238,392" fill="#D7CCC8" />
+    <polygon points="240,358 192,314 180,356 236,386" fill="#C59B48" />
+
+    <!-- Right Book Cover / Outer Page -->
+    <polygon points="256,350 320,298 344,360 262,400" fill="#4E342E" />
+    <!-- Right Inner Pages (Gold/Tan) -->
+    <polygon points="258,354 314,306 330,358 262,392" fill="#D7CCC8" />
+    <polygon points="260,358 308,314 320,356 264,386" fill="#C59B48" />
+
+    <!-- Central Spine Divider / Pen Nib (White) -->
+    <polygon points="250,338 244,380 250,402 256,380" fill="#FFFFFF" />
+    <circle cx="250" cy="355" r="2.5" fill="#4E342E" />
+  </g>
+
+  <!-- ================= BOTTOM RED RIBBON BANNER ================= -->
+  <g filter="url(#ribbonShadow)">
+    <!-- Left Ribbon Fold Back -->
+    <polygon points="150,442 120,445 130,468 150,455" fill="url(#ribbonDark)" />
+    <!-- Left Ribbon Swallowtail -->
+    <polygon points="120,445 150,425 155,445 140,470 120,445" fill="url(#ribbonGrad)" />
+
+    <!-- Right Ribbon Fold Back -->
+    <polygon points="350,442 380,445 370,468 350,455" fill="url(#ribbonDark)" />
+    <!-- Right Ribbon Swallowtail -->
+    <polygon points="380,445 350,425 345,445 360,470 380,445" fill="url(#ribbonGrad)" />
+
+    <!-- Main Front Curved Ribbon Banner -->
+    <path d="M 145,432 C 210,412 290,412 355,432 C 362,448 355,472 348,472 C 285,450 215,450 152,472 C 145,472 138,448 145,432 Z" fill="url(#ribbonGrad)" stroke="#FFD54F" stroke-width="1.5" />
+
+    <!-- Banner Highlight Arc -->
+    <path d="M 152,436 C 213,418 287,418 348,436" fill="none" stroke="#FFCDD2" stroke-width="1.2" opacity="0.6" />
+
+    <!-- "D.G. KHAN" Text on Ribbon -->
+    <text x="250" y="458" 
+          font-family="'Arial Black', 'Impact', sans-serif" 
+          font-weight="900" 
+          font-size="28" 
+          fill="#FFEB3B" 
+          stroke="#B71C1C" 
+          stroke-width="1"
+          text-anchor="middle" 
+          letter-spacing="2"
+          transform="rotate(0 250 458)">
+      D.G. KHAN
+    </text>
+  </g>
+</svg>

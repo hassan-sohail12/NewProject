@@ -1,0 +1,11 @@
+{
+  "name": "Jinnah Institute Manager",
+  "description": "Management system for Jinnah Institute of Nursing and Allied health sciences Dera Ghazi Khan.",
+  "requestFramePermissions": [],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
